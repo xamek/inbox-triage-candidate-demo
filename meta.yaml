@@ -1,0 +1,5 @@
+language: python
+run_command: "uvicorn api:app --port 8000"
+eval_command: "python eval.py"
+api_base_url: "http://localhost:8000"
+health_path: "/health"
